@@ -1,0 +1,3 @@
+Reconhecer os níveis de suporte e resistência é uma habilidade que todo trader deve dominar. Uma vez que você saiba como identificar estes níveis, você entenderá como o preço se comporta perto deles e poderá entrar no momento exato para se beneficiar do trading.
+
+O preço se comportará de forma diferente em torno dos níveis de apoio/resistência. Às vezes, ele irá recuar e, às vezes, irá romper. Nesse artigo, vamos nos concentrar em como identificar e [como operar rompimentos de suporte e resistência](como operar rompimentos de suporte e resistência).
